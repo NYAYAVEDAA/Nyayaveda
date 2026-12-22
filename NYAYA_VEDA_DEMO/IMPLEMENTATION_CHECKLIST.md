@@ -1,0 +1,21 @@
+# IMPLEMENTATION CHECKLIST — Local Isolated Demonstration
+
+- [x] Pre-demo recoverable backup (`Nyaya_Veda_PreDemo_Backup.zip`, 311 files, 7,159.2 KB)
+- [x] Production `backend/.env` untouched (SHA-256 verified identical: `c1a51b111b12d8f3`)
+- [x] Zero Redis installed (`PKG redis = False`)
+- [x] Isolated SQLite demo server (`backend/scripts/demo_server.py`) refusing non-SQLite DB URLs
+- [x] 5 demo accounts created (`senior`, `junior`, `advocate`, `admin`, `client` @ `example.com`)
+- [x] Chamber `NYAYAVEDA DEMO LEGAL CHAMBERS` linking Senior + Junior (Advocate isolated)
+- [x] 10 Personal Notes, 5 PDF/DOCX Law Books, 3 Bare Act Refs, 4 Fictional Training Judgments, 7 Previous Petitions
+- [x] 3 TrueType OCR Scans (English 100%, Hindi 100%, Telugu ~90%)
+- [x] 5 Realistic Demonstration Cases with case documents
+- [x] Side-by-side petition comparison across 4 case types + exported DOCX/PDF deliverables (`01..04` + `05_Petition_Comparison_Report.md`)
+- [x] All 30 drafting templates verified (`30/30` HTTP 201)
+- [x] Mandatory PLKI acceptance test: all 9 invariants + all 7 negative conditions passed
+- [x] 2 previously skipped backend Tesseract tests root-caused and run (`21 passed, 0 skipped`)
+- [x] 24 real browser screenshots captured across 4 viewports (`390px`, `768px`, `1024px`, `1440px`)
+- [x] Both local demo servers left RUNNING (`http://127.0.0.1:5173` and `http://127.0.0.1:8000`)
+- [x] Offline interactive HTML showcase (`DEMO_SHOWCASE.html`), Windows start/stop scripts, and clean `NYAYA_VEDA_AI_MENTOR_DEMO.zip` verified
+- [ ] Live Neon `015` / `016` migrations (intentionally NOT executed — awaiting approval)
+- [ ] Live external research (intentionally disabled — `ENABLE_EXTERNAL_RESEARCH=false`)
+- [ ] Local PyTorch neural transformer embeddings (not installed on Python 3.14 Windows — honestly labeled `hash_lexical_fallback`)

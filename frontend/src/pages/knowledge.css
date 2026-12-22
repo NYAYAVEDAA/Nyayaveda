@@ -1,0 +1,518 @@
+.plki {
+  max-width: 1220px;
+  margin: auto;
+  padding: 28px 24px 90px;
+  color: #192343;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.plki header {
+  background:
+    radial-gradient(ellipse at top right, #453789 0, transparent 64%), #171a41;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px;
+  border-radius: 20px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.plki small {
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  font-weight: 700;
+  color: #5645a0;
+  text-transform: uppercase;
+}
+.plki header small {
+  color: #b8bafc;
+  letter-spacing: 0.18em;
+}
+.plki h1 {
+  font:
+    clamp(29px, 4vw, 42px) Georgia,
+    serif;
+  margin: 8px 0;
+}
+.plki h2,
+.plki header p,
+.plki .actions,
+.plki button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.plki h2 {
+  font-size: 18px;
+  font-weight: 650;
+}
+.plki h3 {
+  font-size: 17px;
+  font-weight: 650;
+  margin: 5px 0;
+}
+.plki p {
+  font-size: 13px;
+  color: #546583;
+  line-height: 1.65;
+}
+.plki header p,
+.plki header a {
+  color: #dcdefc;
+}
+.plki .desk {
+  display: grid;
+  grid-template-columns: 246px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.plki .sheet {
+  background: white;
+  border: 1px solid #e1e5ef;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 5px 16px #19234306;
+  min-width: 0;
+}
+.plki .sheet > * + * {
+  margin-top: 12px;
+}
+.plki button,
+.plki a {
+  cursor: pointer;
+  border-radius: 9px;
+  font-weight: 600;
+  padding: 9px 13px;
+  transition: background 0.15s;
+}
+.plki button {
+  background: #f1f3fb;
+  color: #373286;
+}
+.plki aside button {
+  background: transparent;
+  width: 100%;
+  color: #52627a;
+  margin-top: 5px !important;
+}
+.plki button:hover,
+.plki button.selected {
+  color: #4338ca;
+  background: #eeedff;
+}
+.plki button.solid {
+  background: #4838c7;
+  color: white;
+  padding: 11px 22px;
+}
+.plki button.demo {
+  margin-top: 20px !important;
+  border: 1px dashed #928bd2;
+  color: #4b41a3;
+}
+.plki .plki-actions-panel {
+  padding: 14px 16px;
+}
+.plki .plki-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 8px;
+}
+.plki .plki-quick-actions button {
+  width: 100%;
+  justify-content: flex-start;
+  font-size: 13px;
+  padding: 10px 12px;
+  border: 1px solid #e1e5ef;
+  background: #fafbfe;
+  color: #1f2a4d;
+  text-align: left;
+}
+.plki .plki-quick-actions button:hover,
+.plki .plki-quick-actions button.selected {
+  border-color: #c7c3f4;
+  background: #eeedff;
+  color: #4338ca;
+}
+.plki input:not([type="checkbox"]),
+.plki textarea,
+.plki select {
+  background: #fafbfe;
+  border: 1px solid #d7ddeb;
+  border-radius: 9px;
+  padding: 11px;
+  max-width: 100%;
+  min-width: 0;
+  color: #243052;
+  font-weight: 400;
+}
+.plki input:not([type="checkbox"]),
+.plki textarea,
+.plki label select {
+  width: 100%;
+}
+.plki textarea {
+  height: 160px;
+}
+.plki .actions {
+  flex-wrap: wrap;
+}
+.plki .actions input {
+  flex: 1 1 170px;
+}
+.plki .actions h2 {
+  flex: 1 1 160px;
+}
+.plki label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.plki .fields label {
+  text-transform: capitalize;
+}
+.plki .fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+.plki button.entry {
+  width: 100%;
+  background: white;
+  border-top: 1px solid #e5e8f0;
+  text-align: left;
+  padding: 14px 5px;
+  border-radius: 0;
+  margin: 5px 0;
+  color: #192343;
+}
+.plki button.entry:hover {
+  background: #fafaff;
+}
+.plki .entry span {
+  flex: 1;
+}
+.plki .entry small {
+  color: #087663;
+}
+.plki [role="status"],
+.plki [role="alert"],
+.plki .warn {
+  background: #fff5dc;
+  color: #864413;
+  border-radius: 8px;
+  padding: 9px 12px;
+  margin: 8px 0;
+}
+.plki [role="alert"] {
+  color: #921d42;
+  background: #ffebef;
+}
+.plki article {
+  padding: 18px;
+  background: #f8f9fe;
+  border-radius: 12px;
+}
+.plki blockquote {
+  font:
+    17px/1.6 Georgia,
+    serif;
+  border-left: 3px solid #9a93e2;
+  padding-left: 16px;
+  margin: 10px 0;
+}
+.plki summary,
+.plki a {
+  color: #4138a8;
+  cursor: pointer;
+}
+.plki pre {
+  white-space: pre-wrap;
+  font:
+    15px/1.7 Georgia,
+    serif;
+  margin: 12px 0;
+}
+.plki article button,
+.plki details {
+  margin-top: 10px;
+}
+.plki fieldset:disabled {
+  opacity: 0.74;
+}
+@media (max-width: 780px) {
+  .plki {
+    padding: 12px;
+  }
+  .plki .desk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .plki aside button {
+    display: inline-flex;
+    width: auto;
+    padding: 7px;
+  }
+  .plki header,
+  .plki .sheet {
+    padding: 16px;
+  }
+  .plki .entry small {
+    font-size: 9px;
+  }
+}
+.plki header {
+  background:
+    linear-gradient(90deg, #102841 2%, #102841f5 36%, #0d2138a6 70%, #101b3566),
+    url("/images/indian-legal-chambers.jpg") right 48% / 64% auto no-repeat,
+    #102841;
+}
+.plki header small {
+  color: #f5d69e;
+}
+.plki header button {
+  background: #f5d69e;
+  color: #122842;
+  min-height: 44px;
+}
+.plki aside button {
+  justify-content: space-between;
+  min-height: 40px;
+}
+.plki aside button.selected,
+.plki button:hover {
+  background: #e9f1f7;
+  color: #123f65;
+}
+.plki .metric {
+  font-size: 12px;
+  color: #466580;
+  font-variant-numeric: tabular-nums;
+}
+.plki .solid,
+.plki button.solid {
+  background: #153c5d;
+}
+.plki button.solid:hover {
+  background: #245377;
+  color: white;
+}
+.plki .entry small {
+  font-size: 11px;
+}
+.plki h2 {
+  font:
+    normal 22px Georgia,
+    serif;
+  letter-spacing: -0.02em;
+}
+.plki .sheet > h2 svg {
+  color: #975f1b;
+}
+.plki .entry b {
+  font-weight: 650;
+}
+.plki aside button.demo {
+  border-color: #8fa6ba;
+  color: #285479;
+}
+.plki small,
+.plki summary,
+.plki article button,
+.plki a:not(header a) {
+  color: #254d77;
+}
+.plki blockquote {
+  border-color: #d8b77e;
+}
+.plki fieldset,
+.plki input {
+  min-width: 0;
+}
+.plki .actions {
+  row-gap: 12px;
+}
+.plki input[type="checkbox"] {
+  accent-color: #174267;
+}
+.plki article {
+  background: #f3f7fa;
+}
+.plki article button {
+  min-height: 40px;
+}
+.plki aside button.demo {
+  width: 100%;
+  justify-content: center;
+}
+.plki .warn {
+  background: #fff6e6;
+  border-left: 3px solid #c08634;
+}
+@media (max-width: 780px) {
+  .plki aside.sheet {
+    display: flex;
+    overflow: auto;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+  }
+  .plki aside h2 {
+    display: none;
+  }
+  .plki aside button {
+    flex: none;
+    margin: 0 !important;
+    gap: 8px;
+  }
+  .plki aside button.demo {
+    width: auto;
+    order: -1;
+  }
+  .plki header {
+    background-size: cover, cover;
+  }
+  .plki header h1 {
+    font-size: 30px;
+  }
+  .plki header p {
+    font-size: 12px;
+  }
+  .plki .sheet h2 {
+    font-size: 20px;
+  }
+  .plki .actions input {
+    flex-basis: 100%;
+  }
+  .plki .actions .solid {
+    width: 100%;
+    justify-content: center;
+  }
+  .plki .entry {
+    flex-wrap: wrap;
+  }
+  .plki .entry small {
+    font-size: 10px;
+  }
+}
+
+.plki-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.plki-stat-card {
+  background: white;
+  border: 1px solid #e1e5ef;
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: 0 3px 10px #19234305;
+}
+.plki-stat-card span {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #546583;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.plki-stat-card strong {
+  display: block;
+  font: 600 22px/1.2 Georgia, serif;
+  color: #102841;
+  margin-top: 4px;
+}
+.plki-dropzone {
+  border: 2px dashed #b9c6d6;
+  border-radius: 12px;
+  padding: 16px;
+  background: #f8fafc;
+  text-align: center;
+  transition: border-color 0.15s, background 0.15s;
+}
+.plki-dropzone.active {
+  border-color: #153c5d;
+  background: #e9f1f7;
+}
+.plki-progress {
+  width: 100%;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+.plki-progress > div {
+  height: 100%;
+  background: #153c5d;
+  transition: width 0.15s;
+}
+.plki-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.plki-badge.sufficient,
+.plki-badge.verified {
+  background: #dcfce7;
+  color: #166534;
+}
+.plki-badge.partially_sufficient,
+.plki-badge.professional_verification_required,
+.plki-badge.additional_facts_required {
+  background: #fef3c7;
+  color: #92400e;
+}
+.plki-badge.insufficient,
+.plki-badge.conflicting_references,
+.plki-badge.potentially_outdated,
+.plki-badge.repealed,
+.plki-badge.superseded {
+  background: #fee2e2;
+  color: #991b1b;
+}
+.plki-badge.mode {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+.plki-entry-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid #e5e8f0;
+}
+.plki-entry-row .entry {
+  border-top: 0;
+  margin: 0;
+  flex: 1;
+}
+.plki-icon-btn {
+  padding: 7px 9px !important;
+  background: transparent !important;
+  color: #64748b !important;
+  border: 1px solid transparent;
+}
+.plki-icon-btn.fav {
+  color: #b45309 !important;
+}
+.plki-check-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13px;
+  color: #243052;
+}
+.plki-check-row label {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}

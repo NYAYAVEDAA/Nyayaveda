@@ -1,0 +1,50 @@
+Compared to Nyaya_Veda_PLKI.zip
+
+New files
+RELEASE_REVIEW.md
+Practice_Tour.html
+backend/app/core/session_policy.py
+backend/tests/test_device_privacy.py
+frontend/e2e/dashboard.spec.js
+frontend/src/pages/Practice.jsx
+frontend/src/components/DeviceGuard.jsx
+
+Modified files
+.env.production.example
+CHANGES.txt
+DEMO.md
+PLKI_REPORT.md
+README.md
+TEST_RESULTS.txt
+backend/app/api/v1/auth.py
+backend/app/api/v1/knowledge.py
+backend/app/core/config.py
+backend/app/core/permissions.py
+backend/app/core/security.py
+backend/app/main.py
+backend/app/schemas/auth.py
+backend/app/services/auth_service.py
+backend/app/services/case_lifecycle_service.py
+backend/app/services/embedding_service.py
+backend/app/services/knowledge_index.py
+backend/app/services/report_service.py
+backend/tests/test_knowledge.py
+backend/tests/test_phase3_rag.py
+deploy/nginx/nginx.conf
+frontend/e2e/knowledge.spec.js
+frontend/index.html
+frontend/src/App.jsx
+frontend/src/api/client.js
+frontend/src/components/Navbar.jsx
+frontend/src/context/AuthContext.jsx
+frontend/src/index.css
+frontend/src/pages/AccountSecurityPage.jsx
+frontend/src/pages/CaseWorkspacePage.jsx
+frontend/src/pages/CasesPage.jsx
+frontend/src/pages/DashboardPage.jsx
+frontend/src/pages/KnowledgePage.jsx
+frontend/src/pages/LoginPage.jsx
+frontend/src/pages/RegisterPage.jsx
+frontend/src/pages/knowledge.css
+
+Replaced Mentor_Demo.html with Practice_Tour.html.

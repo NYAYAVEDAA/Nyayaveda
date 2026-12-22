@@ -1,0 +1,608 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family:
+      "Inter",
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+
+  .font-legal-serif {
+    font-family: "Newsreader", "Georgia", "Cambria", "Times New Roman", serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Workspace design tokens */
+@theme {
+  --color-indigo-50: #eff5f9;
+  --color-indigo-100: #dfebf4;
+  --color-indigo-200: #cddde9;
+  --color-indigo-300: #9eb9ce;
+  --color-indigo-400: #6286a2;
+  --color-indigo-500: #355e80;
+  --color-indigo-600: #204e71;
+  --color-indigo-700: #173e60;
+  --color-indigo-800: #112f4c;
+  --color-indigo-900: #102842;
+  --color-indigo-950: #0b1f33;
+}
+:root {
+  --ink: #102841;
+  --muted: #526479;
+  --line: #dde4eb;
+  --ochre: #996020;
+}
+button:not(:disabled),
+select,
+summary {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: wait;
+}
+:where(a, button, input, textarea, select, summary):focus-visible {
+  outline: 3px solid #14828c !important;
+  outline-offset: 3px;
+}
+:where(input, textarea, select, button, a) {
+  scroll-margin: 90px;
+}
+#main-content {
+  overflow-wrap: anywhere;
+}
+.nv-skip {
+  position: fixed;
+  z-index: 150;
+  top: -90px;
+  left: 1rem;
+  background: white;
+  padding: 14px;
+  border-radius: 8px;
+}
+.nv-skip:focus {
+  top: 10px;
+}
+.nv-warning,
+.nv-curtain {
+  position: fixed;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+  padding: 22px;
+  background: var(--ink);
+  color: white;
+}
+.nv-warning {
+  inset: auto 0 0;
+  flex-wrap: wrap;
+}
+.nv-curtain {
+  inset: 0;
+  flex-direction: column;
+}
+.nv-curtain h1 {
+  font:
+    40px Georgia,
+    serif;
+}
+.nv-warning button,
+.nv-curtain button {
+  border-radius: 8px;
+  color: var(--ink);
+  background: #efd7a2;
+  padding: 10px 18px;
+}
+.nv-auth {
+  max-width: 1020px;
+  display: grid;
+  grid-template-columns: 44fr 56fr;
+  min-height: 530px;
+  margin: clamp(20px, 6vh, 84px) auto 56px;
+  width: 94%;
+  box-shadow: 0 24px 70px #10284112;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  background: white;
+}
+.nv-auth aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 10%;
+  background:
+    linear-gradient(0deg, #0b1e34 2%, #0b2034db 33%, #0b1e3410 88%),
+    url("/images/indian-legal-chambers.jpg") center/cover;
+  color: white;
+}
+.nv-auth aside small,
+.eyeline {
+  color: #f2d59e;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+.nv-auth aside h2 {
+  font:
+    clamp(32px, 4vw, 50px)/1.05 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  margin: 18px 0;
+}
+.nv-auth aside p {
+  font-size: 15px;
+  color: #e1eaf2;
+  line-height: 1.6;
+}
+.nv-form {
+  align-self: center;
+  padding: clamp(24px, 4vw, 62px);
+}
+.nv-form h1,
+.practice h1,
+.practice h2,
+#main-content > div.mx-auto > div:first-child h1 {
+  font-family: Georgia, Cambria, serif;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.026em;
+}
+.nv-form h1,
+#main-content > div.mx-auto > div:first-child h1 {
+  font-size: clamp(26px, 3vw, 33px);
+  line-height: 1.15;
+}
+.nv-form input,
+.nv-form select,
+.nv-form button[type="submit"] {
+  min-height: 45px;
+  border-radius: 9px;
+}
+.nv-form [role="status"] {
+  padding: 12px;
+  background: #e9f7f1;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  color: #185a49;
+}
+.practice {
+  width: min(1184px, 96%);
+  margin: 0 auto;
+  padding: 28px 12px 70px;
+  color: var(--ink);
+  font-size: 14px;
+}
+.practice-cover {
+  padding: 34px 40px;
+  background:
+    linear-gradient(
+      90deg,
+      #0c2038 2%,
+      #102a44fa 36%,
+      #102942a6 59%,
+      #142d4610 92%
+    ),
+    url("/images/indian-high-court.jpg") right 46% / 68% auto no-repeat,
+    #102841;
+  color: white;
+  border-radius: 20px;
+  box-shadow: 0 7px 24px #12263b12;
+}
+.eyeline,
+.privacy-bar,
+.cover-actions,
+.cover-actions a,
+.privacy-bar button,
+.stats > div,
+.choices,
+.box-heading,
+.box-heading a,
+.matter,
+.quick-tools a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.eyeline span {
+  width: 25px;
+  height: 1px;
+  background: #e6c98e;
+}
+.practice h1 {
+  color: white;
+  font-size: clamp(35px, 3.8vw, 48px);
+  line-height: 1.1;
+  margin: 12px 0 8px;
+  max-width: 70%;
+}
+.practice-cover p {
+  color: #e3ebf3;
+  max-width: 60%;
+}
+.cover-actions {
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.cover-actions a {
+  min-height: 44px;
+  padding: 10px 17px;
+  font-weight: 650;
+  border-radius: 9px;
+  background: #f3d79d;
+  color: #132c45;
+}
+.cover-actions a + a {
+  color: white;
+  background: #1d3853dd;
+  border: 1px solid #ffffff66;
+}
+.cover-actions a:hover {
+  box-shadow: 0 0 0 2px white;
+}
+.privacy-bar {
+  padding: 9px 3px;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.privacy-bar span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-right: auto;
+}
+.privacy-bar svg {
+  width: 16px;
+  height: 16px;
+}
+.privacy-bar span svg {
+  color: #167464;
+}
+.privacy-bar button {
+  font-weight: 600;
+  min-height: 38px;
+  color: #254566;
+}
+.privacy-bar button:hover,
+.box-heading a:hover,
+.empty a:hover {
+  text-decoration: underline;
+}
+.stats,
+.quick-tools,
+.practice-layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.stats > div,
+.practice-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 3px 8px #0b213305;
+}
+.stats > div {
+  gap: 16px;
+  padding: 19px;
+}
+.practice i {
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf3fb;
+  color: #254d77;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  font-style: normal;
+}
+.stats > div:nth-child(2) i,
+.hearing i {
+  background: #e5f4f0;
+  color: #0c6759;
+}
+.stats > div:nth-child(3) i {
+  background: #fcf3df;
+  color: #84531a;
+}
+.stats > div:nth-child(4) i {
+  background: #fcece8;
+  color: #a0433b;
+}
+.stats strong {
+  font-size: 27px;
+  font-weight: 650;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.stats span,
+.matter span,
+.empty span {
+  color: var(--muted);
+  display: block;
+  font-size: 13px;
+  margin-top: 3px;
+}
+.practice-layout {
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  margin: 18px 0;
+}
+.practice-box {
+  padding: 22px 24px;
+  min-width: 0;
+}
+.practice h2 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+.box-heading {
+  justify-content: space-between;
+}
+.box-heading a,
+.empty a {
+  font-size: 13px;
+  color: #20547b;
+  font-weight: 650;
+}
+.choices {
+  margin: 16px 0 8px;
+  flex-wrap: wrap;
+}
+.choices button {
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 550;
+}
+.choices button[aria-pressed="true"] {
+  background: #142e49;
+  color: white;
+}
+.matter {
+  gap: 13px;
+  padding: 15px 2px;
+  border-top: 1px solid #e9edf3;
+}
+.matter:hover,
+.quick-tools a:hover,
+.choices button[aria-pressed="false"]:hover {
+  background: #eff5fa;
+}
+.matter b {
+  font-weight: 630;
+}
+.matter div {
+  flex: 1;
+  min-width: 0;
+}
+.matter small {
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+  background: #eef5fb;
+  color: #254d77;
+  border-radius: 7px;
+  padding: 4px 8px;
+  font-weight: 600;
+}
+.matter i {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+}
+.hearing i {
+  width: 50px;
+  height: 50px;
+  font-size: 13px;
+  font-weight: 650;
+  padding: 4px;
+  line-height: 1.2;
+  text-align: center;
+}
+.box-heading + .hearing {
+  margin-top: 20px;
+}
+.empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  gap: 7px;
+  padding: 35px 10px;
+}
+.empty svg {
+  width: 30px;
+  height: 30px;
+  color: #7892a6;
+  margin-bottom: 8px;
+}
+.quick-tools {
+  margin-top: 18px;
+  gap: 10px;
+}
+.quick-tools a {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.quick-tools a svg:last-child {
+  margin-left: auto;
+}
+.quick-tools svg {
+  color: #45617d;
+  flex-shrink: 0;
+}
+.case-sections button {
+  min-height: 40px;
+}
+@media (max-width: 950px) {
+  .stats,
+  .quick-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .practice-layout {
+    grid-template-columns: 1fr;
+  }
+  .practice-cover {
+    background-size: cover, cover;
+    background-position: center;
+  }
+  .practice-cover p {
+    max-width: 75%;
+  }
+}
+@media (max-width: 700px) {
+  .nv-auth {
+    display: block;
+    margin: 14px auto;
+  }
+  .nv-auth aside {
+    padding: 25px;
+    background-position: center 60%;
+  }
+  .nv-auth aside h2 {
+    margin: 6px 0;
+    font-size: 30px;
+  }
+  .nv-auth aside h2 br {
+    display: none;
+  }
+  .nv-auth aside h2 br:after {
+    content: " ";
+  }
+  .nv-auth aside p {
+    display: none;
+  }
+  .nv-form {
+    padding: 24px 19px;
+  }
+  .practice {
+    padding: 14px 5px 48px;
+  }
+  .practice-cover {
+    padding: 24px 18px;
+    background:
+      linear-gradient(90deg, #0d223cee, #0e2945b8),
+      url("/images/indian-high-court.jpg") center/cover;
+  }
+  .practice-cover p,
+  .practice h1 {
+    max-width: 100%;
+  }
+  .cover-actions {
+    gap: 8px;
+  }
+  .cover-actions a {
+    font-size: 12px;
+    padding: 9px 11px;
+  }
+  .privacy-bar span {
+    display: none;
+  }
+  .privacy-bar {
+    justify-content: space-between;
+    padding: 7px;
+  }
+  .stats {
+    gap: 9px;
+  }
+  .stats > div {
+    padding: 12px;
+    gap: 9px;
+  }
+  .stats strong {
+    font-size: 22px;
+  }
+  .stats span {
+    font-size: 12px;
+  }
+  .stats i {
+    width: 33px;
+    height: 33px;
+  }
+  .stats i svg {
+    width: 17px;
+  }
+  .practice-box {
+    padding: 17px 14px;
+  }
+  .matter {
+    gap: 9px;
+  }
+  .matter i:not(.hearing i) {
+    display: none;
+  }
+  .quick-tools a {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .quick-tools a svg:last-child {
+    display: none;
+  }
+  .choices {
+    gap: 3px;
+  }
+  .choices button {
+    padding: 8px 10px;
+  }
+  .case-sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .case-sections button {
+    font-size: 12px;
+    padding: 8px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  input:not([type="checkbox"], [type="radio"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+@media (max-width: 375px) {
+  .nv-top a[href="/"] span:last-child {
+    font-size: 13px;
+  }
+  .nv-top > div:first-child {
+    padding: 0 9px;
+    gap: 6px;
+  }
+  .cover-actions a {
+    width: 100%;
+    justify-content: center;
+  }
+  .stats > div {
+    flex-wrap: wrap;
+  }
+}

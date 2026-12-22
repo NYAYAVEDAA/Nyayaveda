@@ -1,0 +1,397 @@
+{
+  "users": {
+    "senior": {
+      "email": "senior@example.com",
+      "role": "senior",
+      "name": "Adv. Meera Rao"
+    },
+    "junior": {
+      "email": "junior@example.com",
+      "role": "junior",
+      "name": "Adv. Arjun Kumar"
+    },
+    "advocate": {
+      "email": "advocate@example.com",
+      "role": "advocate",
+      "name": "Adv. Priya Sharma"
+    },
+    "admin": {
+      "email": "admin@example.com",
+      "role": "admin",
+      "name": "Demo Administrator"
+    },
+    "client": {
+      "email": "client@example.com",
+      "role": "public_user",
+      "name": "Demo Client"
+    }
+  },
+  "cases": {
+    "partition": 1,
+    "bail": 2,
+    "custody": 3,
+    "maintenance": 4,
+    "civil": 5
+  },
+  "firm_id": 1,
+  "notes_count": 10,
+  "refs": {
+    "bail_judgment_id": 19,
+    "partition_judgment_id": 20,
+    "shared_book_id": 11,
+    "senior_style_id": 1
+  },
+  "ocr_results": {
+    "English": {
+      "id": 30,
+      "languages": [
+        "Latin"
+      ],
+      "extracted_preview": "NYAYA VEDA TRAINING SCAN\n\nAnticipatory bail cooperation notice BNSS 2026",
+      "chars": 72
+    },
+    "Telugu": {
+      "id": 31,
+      "languages": [
+        "Telugu",
+        "Latin"
+      ],
+      "extracted_preview": "\u0c06\u0c38\u0c4d\u0c24\u0c3f \u0c35\u0c3f\u0c2d\u0c1c\u0c28 \u0c2e\u0c30\u0c3f\u0c2f\u0c41 Band \u0c2a\u0c3f\u0c1f\u0c3f\u0c37\u0c28\u0c4d\u200c\n\u0c28\u0c4d\u0c2f\u0c3e\u0c2f \u0c35\u0c47\u0c26 \u0c36\u0c3f\u0c15\u0c4d\u0c37\u0c23 \u0c2a\u0c24\u0c4d\u0c30\u0c02",
+      "chars": 54
+    },
+    "Hindi": {
+      "id": 32,
+      "languages": [
+        "Devanagari"
+      ],
+      "extracted_preview": "\u0938\u0902\u092a\u0924\u094d\u0924\u093f \u092c\u0902\u091f\u0935\u093e\u0930\u093e \u0914\u0930 \u091c\u092e\u093e\u0928\u0924 \u092f\u093e\u091a\u093f\u0915\u093e\n\u0928\u094d\u092f\u093e\u092f \u0935\u0947\u0926 \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0926\u0938\u094d\u0924\u093e\u0935\u0947\u091c\u093c",
+      "chars": 61
+    }
+  },
+  "comparison": {
+    "bail": {
+      "document_type": "Regular Bail Petition",
+      "without_chars": 2521,
+      "with_chars": 4169,
+      "without_sources": 12,
+      "with_sources": 13,
+      "marker_in_without": false,
+      "marker_in_with": true,
+      "citation_in_with": true,
+      "reasoning_chain_present": true
+    },
+    "partition": {
+      "document_type": "Property Partition Suit",
+      "without_chars": 2292,
+      "with_chars": 4217,
+      "without_sources": 5,
+      "with_sources": 6,
+      "marker_in_without": false,
+      "marker_in_with": true,
+      "citation_in_with": true,
+      "reasoning_chain_present": true
+    },
+    "custody": {
+      "document_type": "Police Custody Objections",
+      "without_chars": 1773,
+      "with_chars": 3612,
+      "without_sources": 3,
+      "with_sources": 4,
+      "marker_in_without": false,
+      "marker_in_with": true,
+      "citation_in_with": true,
+      "reasoning_chain_present": true
+    },
+    "maintenance": {
+      "document_type": "Maintenance Petition",
+      "without_chars": 1777,
+      "with_chars": 3539,
+      "without_sources": 4,
+      "with_sources": 5,
+      "marker_in_without": false,
+      "marker_in_with": true,
+      "citation_in_with": true,
+      "reasoning_chain_present": true
+    }
+  },
+  "templates_verified": [
+    {
+      "template_id": "tpl_custody_objections_v1",
+      "document_type": "Police Custody Objections",
+      "status": "PASS",
+      "http": 201,
+      "chars": 1880,
+      "sections_count": 4,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_legal_notice_in_v2",
+      "document_type": "Legal Notice",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2238,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_petition_hc_v2",
+      "document_type": "Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2693,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_counter_affidavit_v2",
+      "document_type": "Counter Affidavit",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2268,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_affidavit_gen_v2",
+      "document_type": "Affidavit",
+      "status": "PASS",
+      "http": 201,
+      "chars": 1877,
+      "sections_count": 6,
+      "has_prayer_or_demand": false
+    },
+    {
+      "template_id": "tpl_bail_bnss_v2",
+      "document_type": "Bail Application",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2916,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_civil_app_cpc_v2",
+      "document_type": "Civil Application",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2723,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_written_statement_cpc_v2",
+      "document_type": "Written Statement",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2268,
+      "sections_count": 7,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_mou_in_v2",
+      "document_type": "Memorandum of Understanding",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2153,
+      "sections_count": 8,
+      "has_prayer_or_demand": false
+    },
+    {
+      "template_id": "tpl_agreement_contract_in_v2",
+      "document_type": "Agreement",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2134,
+      "sections_count": 8,
+      "has_prayer_or_demand": false
+    },
+    {
+      "template_id": "tpl_case_summary_in_v2",
+      "document_type": "Case Summary",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2477,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_legal_opinion_in_v2",
+      "document_type": "Legal Opinion",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2460,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_reply_in_v2",
+      "document_type": "Reply",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2256,
+      "sections_count": 7,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_custom_in_v2",
+      "document_type": "Custom Document",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2339,
+      "sections_count": 6,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_regular_bail_bnss_v2",
+      "document_type": "Regular Bail Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2521,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_anticipatory_bail_bnss_v2",
+      "document_type": "Anticipatory Bail Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2531,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_criminal_petition_bnss_v2",
+      "document_type": "Criminal Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2516,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_civil_petition_cpc_v2",
+      "document_type": "Civil Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2442,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_writ_petition_art226_v2",
+      "document_type": "Writ Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2494,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_appeal_petition_v2",
+      "document_type": "Appeal Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2528,
+      "sections_count": 9,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_property_partition_v2",
+      "document_type": "Property Partition Suit",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2568,
+      "sections_count": 10,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_family_court_v2",
+      "document_type": "Family Court Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2438,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_maintenance_petition_v2",
+      "document_type": "Maintenance Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2488,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_divorce_petition_v2",
+      "document_type": "Divorce Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2475,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_child_custody_v2",
+      "document_type": "Child Custody Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2467,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_interim_app_v2",
+      "document_type": "Interim Application",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2431,
+      "sections_count": 7,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_consumer_complaint_cpa2019_v2",
+      "document_type": "Consumer Complaint",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2533,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_injunction_o39_v2",
+      "document_type": "Injunction Application",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2434,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_criminal_revision_v2",
+      "document_type": "Criminal Revision Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2504,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    },
+    {
+      "template_id": "tpl_discharge_petition_v2",
+      "document_type": "Discharge Petition",
+      "status": "PASS",
+      "http": 201,
+      "chars": 2483,
+      "sections_count": 8,
+      "has_prayer_or_demand": true
+    }
+  ],
+  "junior_visible_titles": [
+    "Criminal Practice Training Manual"
+  ],
+  "junior_sees_restricted": false,
+  "outsider_visible_titles": [
+    "Independent Advocate Private Note"
+  ],
+  "outsider_isolated": true
+}

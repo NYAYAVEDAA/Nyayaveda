@@ -1,0 +1,22 @@
+{
+  "invariants": {
+    "plki_found_judgment": true,
+    "lawyer_approved_reference": true,
+    "authorized_context_reached_drafting_agent": true,
+    "draft_contains_approved_reference": true,
+    "citation_matches_original_source": true,
+    "legal_reasoning_uses_retrieved_context": true,
+    "unauthorized_data_included": false,
+    "unapproved_reference_included": false,
+    "external_confidential_data_leak": false
+  },
+  "conditions": {
+    "1_no_approval_excluded": true,
+    "5_unrelated_case_excluded": true,
+    "4_different_lawyer_excluded": true,
+    "2_approval_revoked_excluded": true,
+    "3_share_revoked_excluded": true,
+    "7_expired_share_excluded": true,
+    "6_new_revision_clears_approval": true
+  }
+}

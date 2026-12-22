@@ -1,0 +1,42 @@
+{
+  "document_type": "Police Custody Objections",
+  "brief": {
+    "court": "In the Court of the Judicial Magistrate of First Class, Example Nagar",
+    "reference": "Crime No. DEMO-17 of 2026",
+    "applicant": "A. Kumar, aged 32 years, storekeeper, resident of Market Road, Example Nagar.\nB. Rao, aged 29 years, driver, resident of Lake Road, Example Nagar.",
+    "respondent": "The State, through the Station House Officer, Central Police Station, Example Nagar.",
+    "first_role": "Petitioners / Accused Nos. 4 and 5",
+    "second_role": "Respondent / Complainant",
+    "accused_numbers": "4 and 5",
+    "challenged_action": "By application dated 9 June 2026, the Investigating Officer seeks three days of police custody to trace twelve cartons said to be missing from the warehouse and to identify the person who authorised their removal.",
+    "bail_status": "Both accused have been in judicial custody since the remand order dated 7 June 2026.",
+    "grounds": [
+      {
+        "record": "page 2, paragraph 4 of the application",
+        "facts": "the prosecution relies on a discrepancy between the dispatch register and the quantity shown on the delivery note.",
+        "argument": "The discrepancy calls for an examination of the two entries. The application does not identify which entry is attributed to Accused No. 4 or indicate that Accused No. 5 had any part in preparing either document."
+      },
+      {
+        "facts": "The seizure list dated 7 June 2026 records the dispatch register at item 3 and the delivery note at item 4.",
+        "argument": "It is respectfully submitted that both records are already available to the Investigating Officer. The application does not explain what additional information concerning those entries requires the removal of either accused from judicial custody."
+      },
+      {
+        "facts": "The application describes Accused No. 4 as the storekeeper. It does not identify the person who signed the disputed release entry.",
+        "argument": "The distinction is material. Access to the register does not, by itself, identify the author of a particular entry. The request should be examined against the specific act attributed to Accused No. 4."
+      },
+      {
+        "facts": "As regards Accused No. 5, the stated basis of the request is his assignment to the vehicle mentioned in the delivery note.",
+        "argument": "The application does not identify any proposed recovery at a location said to be within his knowledge. Nor does it explain why the questions concerning the route cannot be put to him at the place of detention."
+      },
+      {
+        "facts": "The defence recognises that recovery of the missing cartons is a distinct object of the investigation.",
+        "argument": "The objection is to the request for the same period of custody for both accused without distinguishing the inquiry proposed in respect of each. The defence seeks no finding at this stage on the authenticity of the entries or the ultimate responsibility for the shortage."
+      }
+    ],
+    "alternatives": "Specify separately the purpose and duration of any custody permitted in respect of each accused.\nDirect that questions confined to the seized records be put at the place of detention, if practicable.\nRequire a contemporaneous record of the time at which each accused is taken into custody and returned.\nDirect production of each accused before this Court upon expiry of the period fixed by the Court.",
+    "relief": "dismiss the Investigating Officer’s application dated 9 June 2026 for police custody of Accused Nos. 4 and 5 in Crime No. DEMO-17 of 2026, in the interests of justice.",
+    "counsel": "D. Sen (fictional counsel)",
+    "date": "10 June 2026",
+    "place": "Example Nagar"
+  }
+}

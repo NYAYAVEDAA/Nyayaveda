@@ -1,0 +1,52 @@
+Practice and privacy release | Local validation
+105 passed in three groups. The frontend production build succeeded.
+Python 3.12 / Linux / disposable SQLite / synthetic records
+BENCH = title hits, results, exact excerpts, unauthorized matches, median ms, max ms for 8 distinct queries.
+The counts are fixture results. They do not measure accuracy across legal domains.
+
+...................................BENCH 8 8 8 0 20.718701500015868 23.423379000064415
+.............................
+PHASE11_EMBED_CACHE uncached_50=45.35ms cached_50=0.40ms
+.
+PHASE11_LOAD_BENCHMARK workers=8 reqs=48 rps=60.30 avg_ms=123.05 p95_ms=297.39 p99_ms=337.58 error_rate=0.000
+....PHASE3_RAG_EVAL recall@3=1.00 mrr=1.00
+....PHASE4_EVAL doc_cls_acc=1.00 (6/6) entity_recall=0.91 (21/23) entity_precision=0.84
+.....................
+=============================== warnings summary ===============================
+../../../../../..anyio/pytest_plugin.py:14
+  anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+../../../../../..fastapi/testclient.py:1
+  fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+94 passed, 2 warnings in 100.92s (0:01:40)
+
+Frontend tests
+ ✓ tests/session.test.js (3 tests) 15ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  03:24:14
+   Duration  535ms (transform 58ms, setup 0ms, collect 140ms, tests 15ms, environment 0ms, prepare 106ms)
+
+
+Production build
+✓ built in 6.40s
+Browser
+  ✓  1 e2e/dashboard.spec.js:2:1 › practice dashboard, privacy, local filters and device lock (6.6s)
+  ✓  2 e2e/dashboard.spec.js:115:1 › inactivity warning and automatic browser sign-out (1.9s)
+  ✓  3 e2e/knowledge.spec.js:2:1 › lawyer indexes, reviews, revises, and archives a private reference (5.8s)
+  ✓  4 e2e/knowledge.spec.js:93:1 › senior shares one reference and revokes the junior's live access (5.1s)
+  ✓  5 e2e/knowledge.spec.js:153:1 › page level citation and a safe offline fallback (2.8s)
+  ✓  6 e2e/pleading.spec.js:2:1 › lawyer prepares a petition with separate grounds and relief (3.4s)
+  ✓  7 e2e/pleading.spec.js:25:1 › counter to police custody follows the advocate layout (3.0s)
+  ✓  8 e2e/session.spec.js:2:1 › restores an expired session and reports unconfirmed logout (2.2s)
+  8 passed (38.9s)
+
+Recorded walkthrough: 15 images decoded, keyboard navigation and zoom checked.

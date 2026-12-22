@@ -1,0 +1,32 @@
+# Python & Node
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+
+# Local env, secrets, storage & DB data
+.env
+.env.*
+!.env.example
+!.env.production.example
+backend/.env
+backend/.env.*
+demo_data/
+backups/
+deploy/certs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+*credentials_local*
+backend/storage/
+.postgres/
+*.zip
+*.log
+
+frontend/test-results/
+frontend/playwright-report/

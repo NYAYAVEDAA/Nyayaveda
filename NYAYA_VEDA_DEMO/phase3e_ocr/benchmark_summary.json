@@ -1,0 +1,108 @@
+{
+  "total_pages": 60,
+  "failed_pages": 0,
+  "peak_memory_mb": 15.15,
+  "avg_time_s": 0.294,
+  "p95_time_s": 0.365,
+  "by_group": {
+    "English": {
+      "pages": 15,
+      "clean_pages": 10,
+      "clean_avg_char_acc_pct": 100.0,
+      "clean_avg_cer": 0.0,
+      "clean_avg_wer": 0.0,
+      "all_avg_char_acc_pct": 100.0,
+      "avg_conf": 94.8,
+      "avg_time_s": 0.34
+    },
+    "Telugu": {
+      "pages": 15,
+      "clean_pages": 13,
+      "clean_avg_char_acc_pct": 97.72,
+      "clean_avg_cer": 0.0228,
+      "clean_avg_wer": 0.1821,
+      "all_avg_char_acc_pct": 97.92,
+      "avg_conf": 94.0,
+      "avg_time_s": 0.251
+    },
+    "Hindi": {
+      "pages": 15,
+      "clean_pages": 13,
+      "clean_avg_char_acc_pct": 99.63,
+      "clean_avg_cer": 0.0037,
+      "clean_avg_wer": 0.024,
+      "all_avg_char_acc_pct": 99.68,
+      "avg_conf": 90.7,
+      "avg_time_s": 0.257
+    },
+    "Mixed": {
+      "pages": 15,
+      "clean_pages": 15,
+      "clean_avg_char_acc_pct": 95.0,
+      "clean_avg_cer": 0.05,
+      "clean_avg_wer": 0.0695,
+      "all_avg_char_acc_pct": 95.0,
+      "avg_conf": 92.5,
+      "avg_time_s": 0.33
+    }
+  },
+  "legal_fields_exact": "73/75 (97.3%)",
+  "degraded_before_after": [
+    {
+      "idx": 11,
+      "condition": "skew_5deg",
+      "raw_char_acc_pct": 97.7,
+      "upgraded_char_acc_pct": 100.0,
+      "preprocessing_applied": [
+        "grayscale",
+        "illumination_shadow_normalization",
+        "deskew_-5deg"
+      ]
+    },
+    {
+      "idx": 12,
+      "condition": "rotate_90",
+      "raw_char_acc_pct": 100.0,
+      "upgraded_char_acc_pct": 100.0,
+      "preprocessing_applied": [
+        "grayscale",
+        "illumination_shadow_normalization"
+      ]
+    },
+    {
+      "idx": 13,
+      "condition": "dark_shadow",
+      "raw_char_acc_pct": 100.0,
+      "upgraded_char_acc_pct": 100.0,
+      "preprocessing_applied": [
+        "grayscale",
+        "illumination_shadow_normalization"
+      ]
+    },
+    {
+      "idx": 14,
+      "condition": "blur",
+      "raw_char_acc_pct": 100.0,
+      "upgraded_char_acc_pct": 100.0,
+      "preprocessing_applied": [
+        "grayscale",
+        "illumination_shadow_normalization"
+      ]
+    },
+    {
+      "idx": 15,
+      "condition": "table",
+      "raw_char_acc_pct": 100.0,
+      "upgraded_char_acc_pct": 100.0,
+      "preprocessing_applied": [
+        "grayscale",
+        "illumination_shadow_normalization"
+      ]
+    }
+  ],
+  "digital_pdf_check": {
+    "classification": "digital_pdf",
+    "engine": "pypdf",
+    "has_fir": true
+  }
+}
